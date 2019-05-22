@@ -14,6 +14,8 @@
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
++ user has many notebooks
++ user has many notes through notebooks
   
 ## `notes`
 | column name          | data type | details                        |
@@ -27,6 +29,7 @@
 
 + `notebook_id` references `notebooks`
 + index on `notebook_id`
++ belongs to notebook
   
 ## `notebooks`
 | column name       | data type | details                        |
@@ -39,6 +42,8 @@
 
 + `user_id` references `users`  
 + index on `user_id`
++ belongs to user
++ has many notes
 
 ## `tags`
 | column name       | data type | details                        |
@@ -52,6 +57,7 @@
 
 + 'note_id' references 'notes'
 + 'user_id' references 'users'
++ belongs to note
 
 
 

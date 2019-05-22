@@ -1,8 +1,6 @@
-Welcome to the bluebird wiki!
+Welcome to the Endeavornote wiki!
 
-# Bluebird Design Documents
-
-[Bluebird Live]()
+# Endeavornote Design Documents
 
 + [MVP list](mvp-list)
 + [Schema](schema)

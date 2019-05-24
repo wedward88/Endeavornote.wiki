@@ -17,7 +17,7 @@ The following routes, defined in `App`, will render components to the right of `
   + `AllNotesIndex`
     + `NewNoteForm`
 + `/notebooks`
-  + `NotebookListComponent
+  + `NotebookListComponent`
     + `NotebookListItem`
     + `NewNoteForm`
   + `Notebook`

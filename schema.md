@@ -50,14 +50,21 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `name`            | string    | not null, primary key          |
-| `note_id`         | integer   | not null, indexed, foreign key |
 | `user_id`         | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ 'note_id' references 'notes'
 + 'user_id' references 'users'
-+ belongs to note
++ belongs to user
 
+## `taggings`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `note_id`         | string    | not null, indexed, foreign key |
+| `tag_id`          | integer   | not null, indexed, foreign key |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
 
-
++ join table between tags and the notes they belong to.
++ many to many relationship

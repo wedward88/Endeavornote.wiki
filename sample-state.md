@@ -17,17 +17,17 @@
       2: {
         id: 2,
         name: "Celtic's Plays",
-        author: "Larry Bird"
+        author_id: 1
       },        
       26: {
         id: 26,
         username: "NY Football Giants RB playbook",
-        author: "Saquon Barkley"
+        author_id: 2
       },
       4: {
         id: 4,
         username: "My favorite recipes",
-        author: "Saquon Barkley"
+        author_id: 2
       }
     },
     notes: {

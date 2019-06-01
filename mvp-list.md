@@ -34,6 +34,5 @@ Endeavornote, an Evernote clone, is a note taking application that allows users 
 
 
 ### Other Considerations:
-  + Reminders
   + Search
   + Text editor allows for images

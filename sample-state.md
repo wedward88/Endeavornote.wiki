@@ -11,20 +11,20 @@
     notebooks: {      
       26: {
         id: 26,
-        username: "NY Football Giants RB playbook",
+        name: "NY Football Giants RB playbook",
         author_id: 2,
         note_ids: [4, 10]
       },
       4: {
         id: 4,
-        username: "My favorite recipes",
+        name: "My favorite recipes",
         author_id: 2,
         note_ids: [7]
       }
     },
     notes: {
       4: {
-        note_id: 4,
+        id: 4,
         notebookId: 26,
         title: "Outside Run Plays",
         body: "Play 1, Play 2, Play 3",
@@ -32,7 +32,7 @@
         updated_at: '2/20/2019 4:30pm EST'
       },
       7: {
-        note_id: 7,
+        id: 7,
         notebookId: 4,
         title: "How to make shepherds pie",
         body: "steps to make shepherds pie go here",
@@ -40,7 +40,7 @@
         updated_at: '8/21/2019 3:11pm EST'
       },
       10: {
-        note_id: 10,
+        id: 10,
         notebookId: 26,
         title: "Best team in the NFL?",
         body: "Clearly the New York Football Giants",

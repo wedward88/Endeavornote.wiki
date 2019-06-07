@@ -6,6 +6,7 @@
         id: 2,
         username: "sbarkley26",
         notebookIds: [4, 26],
+        default_notebook_id: 4
       }
     },
     notebooks: {      
@@ -62,9 +63,6 @@
           name: 'things I enjoy'
         }
     }
-  },
-  ui: {
-    loading: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],

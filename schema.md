@@ -61,7 +61,7 @@
 | column name       | data type | details                                |
 |:------------------|:---------:|:---------------------------------------|
 | `id`              | integer   | not null, primary key                  |
-| `note_id`         | string    | not null, indexed, foreign key, unique |
+| `note_id`         | integer   | not null, indexed, foreign key, unique |
 | `tag_id`          | integer   | not null, indexed, foreign key, unique |             
 | `created_at`      | datetime  | not null                               |
 | `updated_at`      | datetime  | not null                               |
